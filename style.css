@@ -1,0 +1,161 @@
+* {
+  margin: 0;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+}
+.contanier {
+}
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #3b5d50;
+  padding: 20px 70px 20px 70px;
+}
+.logo {
+}
+.logo h1 {
+  color: white;
+}
+nav {
+}
+ul {
+  list-style-type: none;
+  display: flex;
+}
+ul li {
+  padding: 0px 20px 0px 20px;
+  color: #9daea2;
+}
+ul li:hover {
+  cursor: pointer;
+  color: white;
+}
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #3b5d50;
+  padding: 0px 70px 0px 70px;
+}
+.hero-text {
+}
+.hero-text h1 {
+  color: white;
+}
+.hero-text p {
+  padding: 20px 0px 20px 0px;
+  color: #9daea2;
+}
+.hero-text .btn1 {
+  width: 150px;
+  height: 50px;
+  border-radius: 50px;
+  font-size: 18px;
+  border: 0px;
+  background-color: #f8b810;
+}
+.hero-text .btn2 {
+  width: 150px;
+  height: 50px;
+  border-radius: 50px;
+  font-size: 18px;
+  border: 3px solid #9daea2;
+  background-color: #3b5d50;
+}
+.hero-text .btn1:hover {
+  cursor: pointer;
+}
+.hero-text .btn2:hover {
+  cursor: pointer;
+  background-color: white;
+}
+.hero-img {
+}
+.hero-img img {
+}
+.second-section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 0px 70px 0px 70px;
+  height: 100vh;
+}
+.hero-two {
+  width: 300px;
+}
+.hero-two h3 {
+  font-size: 30px;
+}
+.hero-two p {
+  padding: 20px 0px 20px 0px;
+  color: #9daea2;
+}
+.hero-two button {
+  width: 150px;
+  height: 50px;
+  border-radius: 50px;
+  font-size: 18px;
+  border: 0px;
+  background-color: #222222;
+  color: white;
+}
+.first-chair {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.first-chair img {
+  padding-bottom: 20px;
+  height: 300px;
+  width: 300px;
+}
+.first-chair .price {
+  padding: 10px;
+  color: #222222;
+  font-weight: bolder;
+  font-size: 25px;
+}
+.first-chair .chair-name {
+  color: #222222;
+}
+.second-chair {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.second-chair img {
+  padding-bottom: 20px;
+  height: 300px;
+  width: 300px;
+}
+.second-chair .price {
+  padding: 10px;
+  color: #222222;
+  font-weight: bolder;
+  font-size: 25px;
+}
+.second-chair .chair-name {
+  color: #222222;
+}
+.third-chair {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.third-chair img {
+  padding-bottom: 20px;
+  height: 300px;
+  width: 300px;
+}
+.third-chair .price {
+  padding: 10px;
+  color: #222222;
+  font-weight: bolder;
+  font-size: 25px;
+}
+.third-chair .chair-name {
+  color: #222222;
+}
